@@ -4,3 +4,4 @@ numpy==2.4.6
 pandas
 matplotlib
 joblib
+reportlab
